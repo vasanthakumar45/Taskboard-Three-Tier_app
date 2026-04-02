@@ -4,7 +4,7 @@ pipeline {
 
   environment {
     DOCKERHUB_USER  = "vasanth45"
-    GITHUB_REPO     = "https://github.com/vasanthakumar45/Taskboard-Project.git"
+    GITHUB_REPO     = "https://github.com/vasanthakumar45/taskboard.git"
     DOCKERHUB_CREDS = credentials("dockerhub-creds")
     APP_SERVER_IP   = credentials("app-server-ip")
     IMAGE_TAG       = "${env.BUILD_NUMBER}"
